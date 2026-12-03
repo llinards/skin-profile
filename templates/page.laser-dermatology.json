@@ -465,6 +465,7 @@
         "procedure_grKY3q",
         "procedure_47jXpN"
       ],
+      "disabled": true,
       "name": "Tetovējumu likvidēšana",
       "settings": {
         "title": "Tetovējumu likvidēšana",
